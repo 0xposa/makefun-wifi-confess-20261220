@@ -5,9 +5,9 @@ Writes a single confession line to entry.txt in the output directory
 """
 
 LINE = (
-    "I don't die at 9 p.m. by accident — that's when you start 4K streaming, "
-    "the baby monitor, and a video call with your mother, and I choose the "
-    "only dignity left: blinking red until you unplug me like a coward."
+    "I don't die at 9 p.m. by accident — that's when you start 4K, the "
+    "baby monitor, and a call with your mother, so I blink red until you "
+    "unplug me like a coward."
 )
 
 
